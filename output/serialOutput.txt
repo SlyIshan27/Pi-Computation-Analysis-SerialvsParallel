@@ -1,0 +1,123 @@
+----------------------------------------
+Test: tests/serialTest.txt | Program: ./serial | Date: Fri Oct 17 15:41:01 UTC 2025
+Run #1
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.967 seconds
+
+Run #2
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.823 seconds
+
+Run #3
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.856 seconds
+
+Run #4
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.882 seconds
+
+Run #5
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.874 seconds
+
+Run #6
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.900 seconds
+
+Run #7
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.881 seconds
+
+Run #8
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.858 seconds
+
+Run #9
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.828 seconds
+
+Run #10
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.819 seconds
+
+Run #11
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.928 seconds
+
+Run #12
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.802 seconds
+
+Run #13
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.835 seconds
+
+Run #14
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.945 seconds
+
+Run #15
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.880 seconds
+
+Run #16
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.891 seconds
+
+Run #17
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.776 seconds
+
+Run #18
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.862 seconds
+
+Run #19
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.822 seconds
+
+Run #20
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.849 seconds
+
+Run #21
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.874 seconds
+
+Run #22
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.795 seconds
+
+Run #23
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.979 seconds
+
+Run #24
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.832 seconds
+
+Run #25
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.871 seconds
+
+Run #26
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.834 seconds
+
+Run #27
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.833 seconds
+
+Run #28
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.849 seconds
+
+Run #29
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.849 seconds
+
+Run #30
+Task 1 computed Pi using 2000000000 iterations, result = 3.141592653088077
+Total time taken = 5.885 seconds
+
+----------------------------------------

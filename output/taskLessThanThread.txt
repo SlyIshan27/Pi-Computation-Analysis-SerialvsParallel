@@ -1,0 +1,213 @@
+----------------------------------------
+Test: tests/taskLessThanThreadsTest.txt | Program: ./A1 | Date: Fri Oct 17 16:12:33 UTC 2025
+Run #1
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 2.018 seconds
+
+Run #2
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.998 seconds
+
+Run #3
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.880 seconds
+
+Run #4
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.879 seconds
+
+Run #5
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.926 seconds
+
+Run #6
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.947 seconds
+
+Run #7
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.868 seconds
+
+Run #8
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.893 seconds
+
+Run #9
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 2.042 seconds
+
+Run #10
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.979 seconds
+
+Run #11
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.948 seconds
+
+Run #12
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.830 seconds
+
+Run #13
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.780 seconds
+
+Run #14
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.974 seconds
+
+Run #15
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.992 seconds
+
+Run #16
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.971 seconds
+
+Run #17
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.975 seconds
+
+Run #18
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.908 seconds
+
+Run #19
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 2.013 seconds
+
+Run #20
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.962 seconds
+
+Run #21
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.848 seconds
+
+Run #22
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.670 seconds
+
+Run #23
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.754 seconds
+
+Run #24
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.791 seconds
+
+Run #25
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.777 seconds
+
+Run #26
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.815 seconds
+
+Run #27
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.854 seconds
+
+Run #28
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.882 seconds
+
+Run #29
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 3 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.729 seconds
+
+Run #30
+Thread 2 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 8 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 4 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Thread 1 completed computed Pi using 500000000 iterations, the result is 3.141592651589258
+Total time taken = 1.839 seconds
+
+----------------------------------------
